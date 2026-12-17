@@ -3,207 +3,409 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pinky Gupta's Data Analyst and Python Developer portfolio.">
     <title>Pinky Gupta | Data Analyst Portfolio</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 <body>
 
-    <header>
-        <nav>
-            <h2 class="logo">Pinky Gupta<span>.</span></h2>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+<div class="page-glow glow-one"></div>
+<div class="page-glow glow-two"></div>
 
-    <section id="home" class="hero">
+<header class="header">
+    <nav class="navbar">
+        <a href="#home" class="logo">Pinky Gupta<span>.</span></a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#certifications">Certificates</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <!-- HERO -->
+    <section id="home" class="hero section">
         <div class="hero-content">
-            <p class="tag">ASPIRING DATA ANALYST</p>
-            <h1>Hi, I'm <span>Pinky Gupta</span></h1>
-            <h2>I turn data into meaningful insights.</h2>
-            <p>BSc Computer Science student passionate about Python,
-            Excel, SQL and data analysis. Currently learning and
-            building practical projects.</p>
-            <a href="#projects" class="btn">Explore My Work</a>
-        </div>
-        <div class="hero-circle">PG</div>
-    </section>
+            <div class="availability">
+                <span class="availability-dot"></span>
+                OPEN TO INTERNSHIP OPPORTUNITIES
+            </div>
 
-    <section id="about" class="section">
-        <p class="tag">GET TO KNOW ME</p>
-        <h2>About Me</h2>
-        <div class="card">
-            <p>
-            I am a third-year BSc.(Computer Science) student interested
-            in data analytics. I enjoy learning new technologies,
-            solving problems and working on practical projects.
-            My goal is to develop strong analytical skills and begin
-            my career as a Data Analyst.
-        </p>
-        </div>
-    </section>
+            <p class="eyebrow">HELLO, I'M PINKY GUPTA</p>
 
-    <section id="skills" class="section">
-        <p class="tag">WHAT I WORK WITH</p>
-        <h2>My Skills</h2>
-        <div class="cards">
-            <div class="card"><h3>Python</h3><p>Basic programming and project development</p></div>
-            <div class="card"><h3>Microsoft Excel</h3><p>Data Entry, Data Organization, Sorting, Filtering and Basic Spreadsheet Operations</p></div>
-            <div class="card"><h3>SQL</h3><p>Currently learning database queries</p></div>
-            <div class="card"><h3>Tools</h3><p>Streamlit, SQLite, GitHub and VS Code</p></div>
-        </div>
-    </section>
+            <h1>Turning curiosity<br>into <span>meaningful work.</span></h1>
 
-    <section id="projects" class="section">
-    <p class="tag">MY WORK</p>
-    <h2>Featured Projects</h2>
+            <h2>Aspiring Data Analyst <span class="divider-line">|</span> Python Developer Intern</h2>
 
-    <div class="cards">
-
-        <!-- InterviewAce -->
-        <div class="card">
-            <h3>InterviewAce</h3>
-
-            <p>
-                An AI-powered interview preparation platform
-                designed to help students prepare for job
-                interviews and improve their technical skills.
+            <p class="hero-description">
+                Third-year B.Sc. Computer Science student passionate about
+                data, technology and building practical applications.
+                I enjoy learning new tools and solving problems through projects.
             </p>
 
-            <h4>Key Features</h4>
-            <ul>
-                <li>User registration and login</li>
-                <li>Career-based quizzes</li>
-                <li>Multiple difficulty levels</li>
-                <li>Mock interview practice</li>
-                <li>AI-based answer feedback</li>
-                <li>Resume and skill analysis</li>
-                <li>PDF performance reports</li>
-            </ul>
-
-            <p class="project-tag">
-                Python · Streamlit · SQLite
-            </p>
-
-            <a href="https://github.com/santoshpinky900-dotcom/InterviewAce"
-               target="_blank" rel="noopener noreferrer" class="btn">
-
-                View Project →
-            </a>
-            <a href="https://https-ai-interviewace.streamlit.app/"
-               target="_blank" class="btn">
-
-
-                Live Demo
-            </a>
-        </div>
-
-        <!-- BappaTrail -->
-        <div class="card">
-            <h3>BappaTrail</h3>
-
-            <p>
-                An interactive Ganpati cultural exploration
-                website featuring seven iconic destinations
-                across Maharashtra.
-            </p>
-
-            <h4>Key Features</h4>
-            <ul>
-                <li>Seven Ganpati destinations</li>
-                <li>Historical and cultural information</li>
-                <li>Interactive map using Folium</li>
-                <li>Location markers and connected routes</li>
-                <li>Destination exploration</li>
-            </ul>
-
-            <p class="project-tag">
-                Python · Streamlit · Folium
-            </p>
-
-            <a href="https://github.com/santoshpinky900-dotcom/BappaTrail"
-               target="_blank" rel="noopener noreferrer" class="btn">
-
-                View Project →
-            </a>
-            <a href="https://bappatrail-cxcow66nz2sbesxnqnhumk.streamlit.app/"
-               target="_blank" class="btn">
-
-
-                Live Demo
-            </a>
-        </div>
-
-        <!-- Future Data Analysis Project -->
-        <div class="card">
-            <h3>Data Analysis Project</h3>
-
-            <p>
-                A practical data analysis project is currently
-                planned. More details will be added after
-                completion.
-            </p>
-
-            <p class="project-tag">
-                Coming Soon
-            </p>
-        </div>
-
-    </div>
-</section>
-
-    <section id="education" class="section">
-        <p class="tag">MY BACKGROUND</p>
-        <h2>Education</h2>
-        <div class="card">
-            <h3>Bachelor of Science in Computer Science</h3>
-            <p>Third Year · University of Mumbai</p>
-        </div>
-    </section>
-
-    <section id="contact" class="section">
-    <p class="tag">LET'S CONNECT</p>
-    <h2>Contact Me</h2>
-    <p class="section-text">
-        You can contact me through email or GitHub.
-    </p>
-
-    <div class="cards">
-        <div class="card">
-            <h3>Email</h3>
-            <p>santoshpinky900@gmail.com</p>
-        </div>
-
-        <div class="card">
-            <h3>GitHub</h3>
-            <p>
-                <a href="https://github.com/santoshpinky900-dotcom"
-                   target="_blank" style="color:#38bdf8;">
-                   Visit My GitHub
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">
+                    Explore My Work <i class="fas fa-arrow-right"></i>
                 </a>
-            </p>
+                <a href="./resume.pdf" download class="btn btn-secondary">
+                    <i class="fas fa-download"></i> Download Resume
+                </a>
+            </div>
+
+            <div class="social-links">
+                <a href="https://github.com/santoshpinky900-dotcom" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://linkedin.com/in/pinky-gupta-764b27424" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="mailto:santoshpinky900@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
         </div>
-    </div>
 
-    <a href="./resume.pdf"
-    download="PINKY GUPTA.docx"
-    class="btn">
+        <div class="hero-visual">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
 
-    
+            <div class="profile-card">
+                <div class="profile-top">
+                    <span>MY PORTFOLIO</span>
+                    <i class="fas fa-sparkles"></i>
+                </div>
+                <div class="profile-initials">PG</div>
+                <h3>Pinky Gupta</h3>
+                <p>Computer Science Student</p>
+                <div class="profile-bottom">
+                    <span><i class="fas fa-code"></i> Python</span>
+                    <span><i class="fas fa-chart-simple"></i> Data</span>
+                </div>
+            </div>
 
-       Download My Resume
-    </a>
-</section>
+            <div class="floating-chip chip-one">
+                <i class="fas fa-database"></i> SQL
+            </div>
+            <div class="floating-chip chip-two">
+                <i class="fas fa-chart-column"></i> Excel
+            </div>
+            <div class="floating-chip chip-three">
+                <i class="fab fa-python"></i> Python
+            </div>
+        </div>
 
-    <footer>
-        <p>© 2026 Pinky Gupta | Data Analyst Portfolio</p>
-    </footer>
+        <a href="#about" class="scroll-indicator">
+            <span>SCROLL TO EXPLORE</span>
+            <i class="fas fa-arrow-down"></i>
+        </a>
+    </section>
 
-    <script src="script.js"></script>
+    <!-- ABOUT -->
+    <section id="about" class="section">
+        <div class="section-heading">
+            <p class="eyebrow">A LITTLE ABOUT ME</p>
+            <h2>More than just <span>a student.</span></h2>
+            <p>My journey, interests and what motivates me.</p>
+        </div>
+
+        <div class="about-layout">
+            <div class="about-main card">
+                <div class="about-icon"><i class="fas fa-user-graduate"></i></div>
+                <h3>Hello, I'm Pinky!</h3>
+                <p>
+                    I am a third-year B.Sc. Computer Science student at
+                    Pune Vidyarthi Griha's College of Science and Technology,
+                    University of Mumbai.
+                </p>
+                <p>
+                    I have hands-on experience building web applications
+                    using Python, Streamlit and SQLite. I am developing
+                    my knowledge of data analytics through Excel, SQL
+                    and Power BI.
+                </p>
+                <p>
+                    I enjoy problem-solving, exploring technology and
+                    learning through practical projects. My goal is to
+                    start my career in Data Analytics or Python Development
+                    and contribute to a professional team.
+                </p>
+            </div>
+
+            <div class="about-highlights">
+                <div class="highlight-card card">
+                    <i class="fas fa-laptop-code"></i>
+                    <div><h3>Practical Learning</h3><p>Learning by building projects</p></div>
+                </div>
+                <div class="highlight-card card">
+                    <i class="fas fa-lightbulb"></i>
+                    <div><h3>Curiosity</h3><p>Exploring new technologies</p></div>
+                </div>
+                <div class="highlight-card card">
+                    <i class="fas fa-bullseye"></i>
+                    <div><h3>Career Goal</h3><p>Data Analytics & Python</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+        <div class="section-heading">
+            <p class="eyebrow">WHAT I WORK WITH</p>
+            <h2>My Technical <span>Toolkit.</span></h2>
+            <p>Tools and technologies I use or am currently learning.</p>
+        </div>
+
+        <div class="skills-grid">
+            <div class="skill-card card">
+                <div class="skill-icon"><i class="fab fa-python"></i></div>
+                <h3>Python</h3>
+                <p>Basic programming and application development.</p>
+                <span class="skill-level">FOUNDATION</span>
+            </div>
+
+            <div class="skill-card card">
+                <div class="skill-icon"><i class="fas fa-file-excel"></i></div>
+                <h3>Microsoft Excel</h3>
+                <p>Data entry, organization, sorting, filtering and spreadsheet operations.</p>
+                <span class="skill-level">FOUNDATION</span>
+            </div>
+
+            <div class="skill-card card">
+                <div class="skill-icon"><i class="fas fa-database"></i></div>
+                <h3>SQL</h3>
+                <p>Learning database queries and data retrieval.</p>
+                <span class="skill-level">LEARNING</span>
+            </div>
+
+            <div class="skill-card card">
+                <div class="skill-icon"><i class="fas fa-chart-pie"></i></div>
+                <h3>Power BI</h3>
+                <p>Currently learning data visualization and dashboards.</p>
+                <span class="skill-level">LEARNING</span>
+            </div>
+
+            <div class="skill-card card">
+                <div class="skill-icon"><i class="fas fa-code"></i></div>
+                <h3>HTML & CSS</h3>
+                <p>Basic website structure and styling.</p>
+                <span class="skill-level">BASIC</span>
+            </div>
+
+            <div class="skill-card card">
+                <div class="skill-icon"><i class="fas fa-server"></i></div>
+                <h3>SQLite</h3>
+                <p>Basic database operations and data storage.</p>
+                <span class="skill-level">PROJECT EXPERIENCE</span>
+            </div>
+
+            <div class="skill-card card">
+                <div class="skill-icon"><i class="fas fa-screwdriver-wrench"></i></div>
+                <h3>Development Tools</h3>
+                <p>Streamlit, Git, GitHub and VS Code.</p>
+                <span class="skill-level">PROJECT EXPERIENCE</span>
+            </div>
+
+            <div class="skill-card card">
+                <div class="skill-icon"><i class="fas fa-map-location-dot"></i></div>
+                <h3>Other Tools</h3>
+                <p>Microsoft PowerPoint and Folium map visualization.</p>
+                <span class="skill-level">BASIC</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+        <div class="section-heading">
+            <p class="eyebrow">MY WORK & EXPERIENCE</p>
+            <h2>Projects I've <span>Created.</span></h2>
+            <p>Practical applications built while learning and exploring technology.</p>
+        </div>
+
+        <div class="projects-grid">
+
+            <article class="project-card card">
+                <div class="project-art art-interview">
+                    <div class="art-icon"><i class="fas fa-comments"></i></div>
+                    <span>01 / PYTHON PROJECT</span>
+                    <div class="art-decoration">InterviewAce</div>
+                </div>
+                <div class="project-content">
+                    <div class="project-meta"><span>PYTHON</span><span>STREAMLIT</span><span>SQLITE</span></div>
+                    <h3>InterviewAce</h3>
+                    <p>
+                        An AI-powered interview preparation platform
+                        designed to help students practice technical
+                        and HR interviews.
+                    </p>
+                    <h4>Key Features</h4>
+                    <ul>
+                        <li>User registration and login</li>
+                        <li>Career-based quizzes and difficulty levels</li>
+                        <li>Mock interview practice and answer feedback</li>
+                        <li>Resume analysis and PDF performance reports</li>
+                    </ul>
+                    <div class="project-buttons">
+                        <a href="https://github.com/santoshpinky900-dotcom/InterviewAce" target="_blank" rel="noopener noreferrer" class="btn btn-primary">GitHub <i class="fas fa-arrow-up-right-from-square"></i></a>
+                        <a href="https://https-ai-interviewace.streamlit.app/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Live Demo <i class="fas fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-card card">
+                <div class="project-art art-bappa">
+                    <div class="art-icon"><i class="fas fa-map-marked-alt"></i></div>
+                    <span>02 / WEB APPLICATION</span>
+                    <div class="art-decoration">BappaTrail</div>
+                </div>
+                <div class="project-content">
+                    <div class="project-meta"><span>PYTHON</span><span>STREAMLIT</span><span>FOLIUM</span></div>
+                    <h3>BappaTrail</h3>
+                    <p>
+                        An interactive Ganpati cultural exploration
+                        website featuring seven cultural destinations
+                        across Maharashtra.
+                    </p>
+                    <h4>Key Features</h4>
+                    <ul>
+                        <li>Seven Ganpati destinations</li>
+                        <li>Historical and cultural information</li>
+                        <li>Interactive Folium map</li>
+                        <li>Location markers and connected routes</li>
+                    </ul>
+                    <div class="project-buttons">
+                        <a href="https://github.com/santoshpinky900-dotcom/BappaTrail" target="_blank" rel="noopener noreferrer" class="btn btn-primary">GitHub <i class="fas fa-arrow-up-right-from-square"></i></a>
+                        <a href="https://bappatrail-cxcow66nz2sbesxnqnhumk.streamlit.app/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Live Demo <i class="fas fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- ANALYTICS -->
+    <section id="analytics" class="section">
+        <div class="section-heading">
+            <p class="eyebrow">MY LEARNING IN PROGRESS</p>
+            <h2>Data Analytics <span>Journey.</span></h2>
+            <p>Planned projects to build practical analytical experience.</p>
+        </div>
+
+        <div class="analytics-grid">
+            <div class="analytics-card card">
+                <div class="analytics-icon"><i class="fas fa-chart-line"></i></div>
+                <span class="status-label">PLANNED PROJECT</span>
+                <h3>Sales Data Analysis</h3>
+                <p>Explore a sales dataset, organize data, calculate key metrics and identify sales trends using Excel.</p>
+                <div class="project-meta"><span>MICROSOFT EXCEL</span></div>
+            </div>
+
+            <div class="analytics-card card">
+                <div class="analytics-icon"><i class="fas fa-table"></i></div>
+                <span class="status-label">PLANNED PROJECT</span>
+                <h3>SQL Data Analysis</h3>
+                <p>Work with a sample database, write SQL queries and analyze customer and order information.</p>
+                <div class="project-meta"><span>SQL</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section">
+        <div class="section-heading">
+            <p class="eyebrow">MY ACADEMIC BACKGROUND</p>
+            <h2>Education & <span>Growth.</span></h2>
+        </div>
+
+        <div class="timeline">
+            <div class="timeline-item card">
+                <div class="timeline-marker"><i class="fas fa-graduation-cap"></i></div>
+                <div>
+                    <span class="timeline-date">EXPECTED GRADUATION · 2027</span>
+                    <h3>B.Sc. in Computer Science</h3>
+                    <p>Pursuing – Third Year</p>
+                    <p>Pune Vidyarthi Griha's College of Science and Technology, University of Mumbai.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section id="certifications" class="section">
+        <div class="section-heading">
+            <p class="eyebrow">LEARNING & ACHIEVEMENTS</p>
+            <h2>My <span>Certification.</span></h2>
+        </div>
+
+        <div class="certificate-card card">
+            <div class="certificate-icon"><i class="fas fa-award"></i></div>
+            <div>
+                <span class="timeline-date">FEBRUARY 2026 – MARCH 2026</span>
+                <h3>Microsoft Office Certificate</h3>
+                <p>Aakar Computer Institute, Mumbai</p>
+            </div>
+            <div class="certificate-stamp"><i class="fas fa-certificate"></i></div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+        <div class="contact-panel">
+            <div class="section-heading">
+                <p class="eyebrow">LET'S CONNECT</p>
+                <h2>Have an opportunity?<br><span>Let's talk.</span></h2>
+                <p>I'm interested in learning, collaborating and exploring internship opportunities.</p>
+            </div>
+
+            <div class="contact-grid">
+                <a href="mailto:santoshpinky900@gmail.com" class="contact-card">
+                    <i class="fas fa-envelope"></i>
+                    <span>Email Me</span>
+                    <strong>santoshpinky900@gmail.com</strong>
+                    <i class="fas fa-arrow-up-right-from-square contact-arrow"></i>
+                </a>
+
+                <a href="https://linkedin.com/in/pinky-gupta-764b27424" target="_blank" rel="noopener noreferrer" class="contact-card">
+                    <i class="fab fa-linkedin-in"></i>
+                    <span>Connect on</span>
+                    <strong>LinkedIn</strong>
+                    <i class="fas fa-arrow-up-right-from-square contact-arrow"></i>
+                </a>
+
+                <a href="https://github.com/santoshpinky900-dotcom" target="_blank" rel="noopener noreferrer" class="contact-card">
+                    <i class="fab fa-github"></i>
+                    <span>Explore my</span>
+                    <strong>GitHub</strong>
+                    <i class="fas fa-arrow-up-right-from-square contact-arrow"></i>
+                </a>
+            </div>
+
+            <a href="./resume.pdf" download class="btn btn-primary contact-resume">
+                <i class="fas fa-file-arrow-down"></i> Download My Resume
+            </a>
+        </div>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <a href="#home" class="footer-logo">Pinky<span>.</span></a>
+    <p>Designed & built with care by Pinky Gupta.</p>
+    <p class="copyright">© <span id="year"></span> All rights reserved.</p>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+</button>
+
+<script src="script.js"></script>
 </body>
 </html>
